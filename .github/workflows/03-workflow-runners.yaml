@@ -3,10 +3,10 @@ name: 03 - Workflow Runners
 on: push
 
 jobs:
-  ubantu-echo:
-    runs-on: ubantu-latest
+  ubuntu-echo:
+    runs-on: ubuntu-latest
     steps:
       - name: Show OS
         run: |
-          echo "This job is running on an Ubantu runner."
+          echo "This job is running on an Ubuntu runner."
           echo "Runner OS: $RUNNER_OS"
